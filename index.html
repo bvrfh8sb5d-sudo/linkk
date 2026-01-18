@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelime Serüveni - İndir</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f4f4f4; color: #333; }
+        .container { text-align: center; padding: 20px; }
+        .loader { border: 4px solid #f3f3f3; border-top: 4px solid #3498db; border-radius: 50%; width: 30px; height: 30px; animation: spin 2s linear infinite; margin: 0 auto 20px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </script>
+    <script type="text/javascript">
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+            // iOS (iPhone, iPad, iPod) Yönlendirmesi
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                window.location.href = "https://apps.apple.com/us/app/word-adventure-offline-game/id6757227122";
+            } 
+            // Android Yönlendirmesi
+            else if (/android/i.test(userAgent)) {
+                window.location.href = "https://play.google.com/store/apps/details?id=com.kelimeseruveni.app";
+            } 
+            // Masaüstü veya diğer cihazlar için (app-ads sayfasına yönlendirir)
+            else {
+                setTimeout(function() {
+                    window.location.href = "https://bvrfh8sb5d-sudo.github.io/app-ads/";
+                }, 3000);
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="loader"></div>
+        <h2>Mağazaya yönlendiriliyorsunuz...</h2>
+        <p>Lütfen bekleyin, cihazınız algılanıyor.</p>
+    </div>
+</body>
+</html>
